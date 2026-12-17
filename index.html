@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amnésia — Roupas que ficam na memória | Muriaé - MG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER FIXO -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand">
+        <span class="brand-icon"><i class="fa-solid fa-bag-shopping"></i></span>
+        <span class="brand-name">amnésia</span>
+        <span class="brand-badge">MURIAÉ - MG</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#estilos">Estilos</a>
+        <a href="#encomenda">Encomenda</a>
+        <a href="#loja">Loja</a>
+        <a href="#trocas">Trocas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/553237228872" target="_blank" rel="noopener" class="btn-outline-sm">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>(32) 3722-8872</span>
+        </a>
+        <a href="#encomenda" class="cart-btn" aria-label="Ir para sua sacola">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count" id="headerCartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="pill-badge">
+            <i class="fa-solid fa-star"></i>
+            COLEÇÃO 2025 • PEÇAS NOVAS TODA SEMANA
+          </span>
+          <h1>Roupas que ficam <span>na memória</span></h1>
+          <p class="hero-subtitle">
+            Peças femininas e masculinas escolhidas uma a uma na Amnésia, no centro de Muriaé. Monte sua encomenda aqui no site, pague no Pix ou cartão e retire na loja ou receba em casa.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#catalogo" class="btn btn-primary">
+              Ver o catálogo <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="https://wa.me/553237228872" target="_blank" rel="noopener" class="btn btn-outline">
+              <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+            </a>
+          </div>
+
+          <div class="hero-divider"></div>
+
+          <div class="hero-info-row">
+            <div class="hero-info-item">
+              <span class="info-label">RETIRADA</span>
+              <strong>Na loja, no centro de Muriaé</strong>
+            </div>
+            <div class="hero-info-item">
+              <span class="info-label">PAGAMENTO</span>
+              <strong>Pix ou cartão</strong>
+            </div>
+            <div class="hero-info-item">
+              <span class="info-label">ATENDIMENTO</span>
+              <strong>(32) 3722-8872</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-mosaic">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80" alt="Look dobrado com camiseta branca e jeans" class="mosaic-large" />
+            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=500&q=80" alt="Camisas no cabide da loja" class="mosaic-small" />
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=500&q=80" alt="Peças organizadas na Amnésia" class="mosaic-small" />
+          </div>
+          <div class="hero-banner">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span>Monte a encomenda em 2 minutos e pague no Pix</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- BARRA DE BENEFÍCIOS -->
+      <div class="container">
+        <div class="benefits-bar">
+          <div class="benefit-item">
+            <i class="fa-solid fa-qrcode"></i>
+            <div>
+              <strong>Pix ou cartão</strong>
+              <span>QR Code no site ou cartão na maquininha</span>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <i class="fa-solid fa-store"></i>
+            <div>
+              <strong>Retirada no centro</strong>
+              <span>Retire na loja sem taxa, no seu tempo</span>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <div>
+              <strong>Entrega combinada</strong>
+              <span>Taxa e prazo alinhados direto no WhatsApp</span>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+              <strong>Atendimento direto</strong>
+              <span>Tire dúvidas de tamanho e caimento</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTILOS DA CASA -->
+    <section class="section section-light" id="estilos">
+      <div class="container">
+        <span class="section-eyebrow">ESTILOS DA CASA</span>
+        <h2 class="section-title">Três jeitos de vestir a Amnésia</h2>
+        <p class="section-desc">A vitrine organizada por famílias de peças. Escolha por onde começar e veja tudo no catálogo completo.</p>
+
+        <div class="styles-grid">
+          <a href="#catalogo" class="style-card" data-quick-filter="Tudo">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=700&q=80" alt="Camisaria" />
+            <div class="style-overlay">
+              <h3>Camisaria</h3>
+              <p>Camisetas, polos, camisas e peças leves para o dia a dia.</p>
+            </div>
+          </a>
+          <a href="#catalogo" class="style-card" data-quick-filter="Feminina">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=700&q=80" alt="Alfaiataria" />
+            <div class="style-overlay">
+              <h3>Alfaiataria</h3>
+              <p>Blazers, calças sociais e conjuntos pensados para destacar.</p>
+            </div>
+          </a>
+          <a href="#catalogo" class="style-card" data-quick-filter="Masculina">
+            <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=700&q=80" alt="Streetwear" />
+            <div class="style-overlay">
+              <h3>Streetwear</h3>
+              <p>Calças, jaquetas e moletons com estilo urbano e confortável.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section" id="catalogo">
+      <div class="container">
+        <span class="section-eyebrow">CATÁLOGO</span>
+        <div class="catalog-header">
+          <div>
+            <h2 class="section-title">Peças da Amnésia</h2>
+            <p class="section-desc">Seleção feminina e masculina da nossa loja. Escolha a categoria, o tamanho e adicione à sacola para encomendar.</p>
+          </div>
+          <span class="catalog-count-badge" id="catalogCountBadge">12 PEÇAS NA VITRINE</span>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-pills" role="tablist" aria-label="Filtrar por categoria">
+            <button class="filter-pill active" data-category="Tudo">Tudo</button>
+            <button class="filter-pill" data-category="Feminina">Feminina</button>
+            <button class="filter-pill" data-category="Masculina">Masculina</button>
+          </div>
+
+          <div class="catalog-inputs">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="searchInput" placeholder="Buscar peça..." />
+            </div>
+            <select id="sortSelect" aria-label="Ordenar produtos">
+              <option value="featured">Destaques</option>
+              <option value="price-asc">Menor preço</option>
+              <option value="price-desc">Maior preço</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Renderizado via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ENCOMENDA (SACOLA + CHECKOUT) -->
+    <section class="section section-light" id="encomenda">
+      <div class="container">
+        <span class="section-eyebrow">ENCOMENDA</span>
+        <h2 class="section-title">Monte sua sacola e finalize aqui</h2>
+        <p class="section-desc">Ajuste as quantidades, escolha como quer receber, opte entre Pix ou cartão e envie a encomenda em poucos cliques.</p>
+
+        <div class="steps-row">
+          <div class="step-pill">
+            <span class="step-num">1</span>
+            <span>Escolha as peças e os tamanhos</span>
+          </div>
+          <div class="step-pill">
+            <span class="step-num">2</span>
+            <span>Preencha nome e WhatsApp</span>
+          </div>
+          <div class="step-pill">
+            <span class="step-num">3</span>
+            <span>Pague no Pix ou no cartão</span>
+          </div>
+        </div>
+
+        <div class="checkout-grid">
+          <!-- COLUNA ESQUERDA: SACOLA -->
+          <div class="checkout-card">
+            <div class="card-head">
+              <h3>Sua sacola</h3>
+              <span id="bagItemsCount" class="bag-count-label">0 itens</span>
+            </div>
+
+            <div id="bagContent">
+              <!-- Estado vazio ou lista de itens renderizada via JS -->
+            </div>
+
+            <div class="bag-totals">
+              <div class="total-row">
+                <span>Subtotal</span>
+                <span id="bagSubtotal">R$ 0,00</span>
+              </div>
+              <div class="total-row total-final">
+                <span>Total</span>
+                <strong id="bagTotal">R$ 0,00</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- COLUNA DIREITA: DADOS DA ENCOMENDA -->
+          <form class="checkout-card" id="orderForm" novalidate>
+            <h3>Dados da encomenda</h3>
+
+            <div class="form-group">
+              <label for="customerName">Nome completo *</label>
+              <input type="text" id="customerName" placeholder="Como podemos te chamar?" required />
+            </div>
+
+            <div class="form-group">
+              <label for="customerPhone">Telefone / WhatsApp *</label>
+              <input type="tel" id="customerPhone" placeholder="(32) 99999-9999" required />
+            </div>
+
+            <div class="form-group">
+              <label for="customerEmail">E-mail (opcional)</label>
+              <input type="email" id="customerEmail" placeholder="voce@email.com" />
+            </div>
+
+            <div class="form-group">
+              <label>Como quer receber? *</label>
+              <div class="choice-stack">
+                <label class="choice-card active" data-delivery="retirada">
+                  <input type="radio" name="delivery" value="Retirada na loja" checked />
+                  <div>
+                    <strong><i class="fa-solid fa-store"></i> RETIRADA NA LOJA</strong>
+                    <small>Sem taxa. Avisamos no WhatsApp quando estiver pronto.</small>
+                  </div>
+                </label>
+                <label class="choice-card" data-delivery="entrega">
+                  <input type="radio" name="delivery" value="Entrega" />
+                  <div>
+                    <strong><i class="fa-solid fa-truck"></i> ENTREGA</strong>
+                    <small>Combinamos a taxa e o prazo direto no WhatsApp.</small>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Forma de pagamento</label>
+              <div class="choice-row">
+                <label class="choice-card active" data-payment="pix">
+                  <input type="radio" name="payment" value="Pix" checked />
+                  <div>
+                    <strong><i class="fa-solid fa-qrcode"></i> PIX</strong>
+                    <small>QR Code e código copia e cola com o valor total.</small>
+                  </div>
+                </label>
+                <label class="choice-card" data-payment="cartao">
+                  <input type="radio" name="payment" value="Cartão" />
+                  <div>
+                    <strong><i class="fa-regular fa-credit-card"></i> CARTÃO</strong>
+                    <small>Crédito ou débito na maquininha, na retirada ou entrega.</small>
+                  </div>
+                </label>
+              </div>
+              <p class="pix-key-note" id="pixKeyNote">
+                Chave Pix (CNPJ/CPF): <strong>00.000.000/0001-00</strong> — geramos o código na confirmação.
+              </p>
+            </div>
+
+            <div class="form-group">
+              <label for="orderNotes">Observações da encomenda</label>
+              <textarea id="orderNotes" rows="3" placeholder="Cor preferida, ponto de referência para entrega, embalagem de presente..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              Confirmar encomenda
+            </button>
+            <p class="privacy-note">
+              <i class="fa-solid fa-lock"></i> Seus dados são usados apenas para preparar e entregar a encomenda.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section class="section" id="loja">
+      <div class="container">
+        <span class="section-eyebrow">LOCALIZAÇÃO</span>
+        <h2 class="section-title">Venha provar as peças em Muriaé</h2>
+        <p class="section-desc">Nossa loja fica no centro de Muriaé. Passe para ver de perto, conferir os tamanhos e retirar a sua encomenda.</p>
+
+        <div class="location-grid">
+          <div class="location-card">
+            <span class="pill-badge badge-soft"><i class="fa-solid fa-location-dot"></i> CENTRO DE MURIAÉ</span>
+            <h3>Amnésia Muriaé</h3>
+
+            <ul class="info-list">
+              <li>
+                <span class="icon-circle"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <small>ENDEREÇO</small>
+                  <strong>Centro — Muriaé - MG</strong>
+                </div>
+              </li>
+              <li>
+                <span class="icon-circle"><i class="fa-regular fa-clock"></i></span>
+                <div>
+                  <small>HORÁRIO DE FUNCIONAMENTO</small>
+                  <strong>Seg a sex: 9h às 19h • Sáb: 9h às 13h • Dom: fechado</strong>
+                </div>
+              </li>
+              <li>
+                <span class="icon-circle"><i class="fa-brands fa-whatsapp"></i></span>
+                <div>
+                  <small>WHATSAPP</small>
+                  <strong>(32) 3722-8872</strong>
+                </div>
+              </li>
+              <li>
+                <span class="icon-circle"><i class="fa-brands fa-instagram"></i></span>
+                <div>
+                  <small>INSTAGRAM</small>
+                  <strong>@amnesiaeparanoia</strong>
+                </div>
+              </li>
+            </ul>
+
+            <div class="location-actions">
+              <a href="https://maps.google.com/?q=Muriae+MG+Centro" target="_blank" rel="noopener" class="btn btn-primary">
+                <i class="fa-solid fa-map-location-dot"></i> Abrir no mapa
+              </a>
+              <a href="https://wa.me/553237228872" target="_blank" rel="noopener" class="btn btn-outline">
+                <i class="fa-brands fa-whatsapp"></i> Falar com a loja
+              </a>
+            </div>
+          </div>
+
+          <div class="location-card location-photo-card">
+            <div class="store-photo-wrap">
+              <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="Interior da loja Amnésia" />
+              <div class="store-photo-caption">Sua encomenda separada no balcão</div>
+            </div>
+            <div class="location-photo-body">
+              <h4>Como chegar</h4>
+              <ul class="check-list">
+                <li><i class="fa-solid fa-check"></i> Se preferir retirar, é só chegar com o código da encomenda em mãos.</li>
+                <li><i class="fa-solid fa-check"></i> Entregas em Muriaé são combinadas rapidamente pelo WhatsApp.</li>
+                <li><i class="fa-solid fa-check"></i> Dúvida no caminho? Mande uma mensagem que a gente orienta.</li>
+              </ul>
+              <div class="location-actions">
+                <a href="#encomenda" class="btn btn-outline">Ver minha encomenda <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://instagram.com/amnesiaeparanoia" target="_blank" rel="noopener" class="btn btn-outline">Novidades no Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="section instagram-band">
+      <div class="container instagram-grid">
+        <div class="instagram-copy">
+          <span class="section-eyebrow">INSTAGRAM</span>
+          <h2>@amnesiaeparanoia</h2>
+          <p>Chegadas de coleção, peças novas na arara e dicas de como combinar. É no nosso Instagram que as novidades aparecem primeiro.</p>
+          <div class="instagram-buttons">
+            <a href="https://instagram.com/amnesiaeparanoia" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fa-brands fa-instagram"></i> Seguir @amnesiaeparanoia
+            </a>
+            <a href="#encomenda" class="btn btn-outline">
+              <i class="fa-regular fa-comment-dots"></i> Tirar dúvida com a IA
+            </a>
+          </div>
+        </div>
+
+        <div class="insta-gallery">
+          <a href="https://instagram.com/amnesiaeparanoia" target="_blank" rel="noopener" class="insta-item">
+            <img src="https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=400&q=80" alt="Post Instagram 1" />
+            <span class="insta-icon"><i class="fa-brands fa-instagram"></i></span>
+          </a>
+          <a href="https://instagram.com/amnesiaeparanoia" target="_blank" rel="noopener" class="insta-item">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=400&q=80" alt="Post Instagram 2" />
+            <span class="insta-icon"><i class="fa-brands fa-instagram"></i></span>
+          </a>
+          <a href="https://instagram.com/amnesiaeparanoia" target="_blank" rel="noopener" class="insta-item">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=400&q=80" alt="Post Instagram 3" />
+            <span class="insta-icon"><i class="fa-brands fa-instagram"></i></span>
+          </a>
+          <a href="https://instagram.com/amnesiaeparanoia" target="_blank" rel="noopener" class="insta-item">
+            <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=400&q=80" alt="Post Instagram 4" />
+            <span class="insta-icon"><i class="fa-brands fa-instagram"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TROCAS E REEMBOLSO (FAQ) -->
+    <section class="section" id="trocas">
+      <div class="container">
+        <span class="section-eyebrow">TROCAS E REEMBOLSO</span>
+        <h2 class="section-title">Comprou tranquilo, trocou tranquilo</h2>
+        <p class="section-desc">Tudo o que você precisa saber sobre tamanho, devolução, reembolso e pagamento antes e depois de encomendar na Amnésia.</p>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span><i class="fa-solid fa-rotate"></i> Troca de tamanho em até 7 dias</span>
+              <i class="fa-solid fa-chevron-down chevron"></i>
+            </button>
+            <div class="faq-content">
+              <p>Se a peça não ficou no caimento ideal, você pode solicitar a troca de tamanho em até 7 dias corridos com a etiqueta original e sem sinais de uso.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span><i class="fa-solid fa-arrow-rotate-left"></i> Devolução e reembolso em até 7 dias</span>
+              <i class="fa-solid fa-chevron-down chevron"></i>
+            </button>
+            <div class="faq-content">
+              <p>Para compras feitas pelo site, garantimos devolução e estorno integral em até 7 dias corridos após o recebimento, conforme o Código de Defesa do Consumidor.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span><i class="fa-solid fa-shield-halved"></i> Peça com defeito: 30 dias de garantia</span>
+              <i class="fa-solid fa-chevron-down chevron"></i>
+            </button>
+            <div class="faq-content">
+              <p>Caso identifique qualquer defeito de fabricação em até 30 dias, basta entrar em contato que fazemos a substituição ou devolução sem custo.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span><i class="fa-regular fa-credit-card"></i> Pagamento por Pix ou cartão</span>
+              <i class="fa-solid fa-chevron-down chevron"></i>
+            </button>
+            <div class="faq-content">
+              <p>Você pode pagar via Pix diretamente na confirmação da encomenda ou no cartão de crédito/débito na maquininha, tanto na retirada quanto na entrega.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span><i class="fa-solid fa-truck"></i> Retirada na loja e entrega</span>
+              <i class="fa-solid fa-chevron-down chevron"></i>
+            </button>
+            <div class="faq-content">
+              <p>A retirada no centro de Muriaé é gratuita. Para entrega em domicílio, combinamos o valor da taxa e o melhor horário pelo WhatsApp.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span><i class="fa-regular fa-comment-dots"></i> Como pedir troca ou reembolso</span>
+              <i class="fa-solid fa-chevron-down chevron"></i>
+            </button>
+            <div class="faq-content">
+              <p>Chame nossa equipe no WhatsApp informando seu nome, número do pedido e a peça. Resolvemos tudo de forma rápida e sem burocracia.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span><i class="fa-solid fa-lock"></i> Seus dados ficam protegidos</span>
+              <i class="fa-solid fa-chevron-down chevron"></i>
+            </button>
+            <div class="faq-content">
+              <p>Nome, telefone e observações são utilizados exclusivamente para separar, confirmar e entregar a sua encomenda.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-cta">
+          <p>Ficou com dúvida sobre tamanho, troca ou reembolso? Fale com a gente que resolvemos juntos.</p>
+          <a href="https://wa.me/553237228872?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20troca%20ou%20reembolso." target="_blank" rel="noopener" class="btn btn-white">
+            <i class="fa-brands fa-whatsapp"></i> Pedir troca ou reembolso
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#topo" class="brand footer-brand">
+          <span class="brand-name">amnésia</span>
+        </a>
+        <p class="footer-desc">
+          Peças femininas e masculinas escolhidas peça por peça no centro de Muriaé. Monte sua encomenda aqui no site, pague no Pix e retire ou receba em casa.
+        </p>
+        <div class="social-links">
+          <a href="https://wa.me/553237228872" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://instagram.com/amnesiaeparanoia" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="tel:3237228872" aria-label="Telefone"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>NAVEGAR</h4>
+        <ul class="footer-links">
+          <li><a href="#catalogo">Catálogo de peças</a></li>
+          <li><a href="#estilos">Estilos da casa</a></li>
+          <li><a href="#encomenda">Minha encomenda</a></li>
+          <li><a href="#loja">Como chegar</a></li>
+          <li><a href="https://instagram.com/amnesiaeparanoia" target="_blank" rel="noopener">Instagram da loja</a></li>
+          <li><a href="#trocas">Trocas e reembolso</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>CONTATO</h4>
+        <ul class="footer-links">
+          <li>WhatsApp: (32) 3722-8872</li>
+          <li>@amnesiaeparanoia</li>
+          <li>Centro — Muriaé - MG</li>
+          <li>Seg a sex: 9h às 19h • Sáb: 9h às 13h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 amnésia • www.amnesia.com.br</span>
+      <span>Encomendas online com retirada no centro de Muriaé ou entrega combinada.</span>
+    </div>
+  </footer>
+
+  <!-- MODAL DE CONFIRMAÇÃO / PIX -->
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModalBtn" aria-label="Fechar modal">&times;</button>
+      <div class="modal-success-icon"><i class="fa-solid fa-check"></i></div>
+      <h3 id="modalTitle">Encomenda confirmada!</h3>
+      <p id="modalSummaryText"></p>
+
+      <div id="pixArea" class="pix-area">
+        <p class="pix-title">Escaneie o QR Code ou copie o código Pix:</p>
+        <img id="pixQrImg" src="" alt="QR Code Pix" class="pix-qr" />
+        <div class="pix-copy-box">
+          <input type="text" id="pixCodeInput" readonly />
+          <button type="button" id="copyPixBtn" class="btn btn-primary btn-sm">Copiar</button>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <a id="whatsappOrderLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-block">
+          <i class="fa-brands fa-whatsapp"></i> Enviar pedido no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
